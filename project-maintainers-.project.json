@@ -1631,15 +1631,6 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Crossplane",
-    "Maintainer Name": "Cem Mergenci",
-    "Company": "Individual",
-    "GitHub Name": "mergenci",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
     "Maintainer Name": "Christopher Haar",
     "Company": "Upbound, Inc.",
     "GitHub Name": "haarchri",
@@ -1820,6 +1811,15 @@
   {
     "Lifecycle": "Graduated",
     "Project": "Crossplane",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "gravufo",
+    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Graduated",
+    "Project": "Crossplane",
     "Maintainer Name": "Harsh harshthakur9030",
     "Company": "Infracloud Technologies INC",
     "GitHub Name": "RealHarshThakur",
@@ -1859,15 +1859,6 @@
     "Maintainer Name": "",
     "Company": "",
     "GitHub Name": "iainlane",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "Jan Sebastian Dittrich",
-    "Company": "Individual",
-    "GitHub Name": "jan-di",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -1967,15 +1958,6 @@
     "Maintainer Name": "JM Fernández",
     "Company": "Individual",
     "GitHub Name": "fernandezcuesta",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "Jon Graca",
-    "Company": "Liberty Mutual Insurance Company",
-    "GitHub Name": "jograca",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -2111,15 +2093,6 @@
     "Maintainer Name": "Maximilian Techritz",
     "Company": "SAP SE",
     "GitHub Name": "maximiliantech",
-    "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Graduated",
-    "Project": "Crossplane",
-    "Maintainer Name": "",
-    "Company": "",
-    "GitHub Name": "mbbush",
     "maintainers.yaml": "https://github.com/crossplane/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-crossplane-maintainers@lists.cncf.io"
   },
@@ -2955,7 +2928,7 @@
     "Lifecycle": "Graduated",
     "Project": "Envoy",
     "Maintainer Name": "aaron choo",
-    "Company": "Individual",
+    "Company": "Bloomberg L.P.",
     "GitHub Name": "aabchoo",
     "maintainers.yaml": "https://github.com/envoyproxy/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-envoy-maintainers@lists.cncf.io"
@@ -10919,9 +10892,27 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "ABC2015",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
     "Maintainer Name": "André Silva",
     "Company": "LexisNexis",
     "GitHub Name": "askpt",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Anton Grübel",
+    "Company": "Individual",
+    "GitHub Name": "gruebel",
     "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
   },
@@ -10937,6 +10928,33 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
+    "Maintainer Name": "Benjamin Evenson",
+    "Company": "Individual",
+    "GitHub Name": "benjiro",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "brian-chebon",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Christian Lutnik",
+    "Company": "Dynatrace LLC",
+    "GitHub Name": "chrfwow",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
     "Maintainer Name": "David Hirsch",
     "Company": "Dynatrace LLC",
     "GitHub Name": "DavidPHirsch",
@@ -10946,9 +10964,108 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "ejscunha",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Eren Atas",
+    "Company": "Individual",
+    "GitHub Name": "erenatas",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "erka",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "fabriziodemaria",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Federico Bond",
+    "Company": "",
+    "GitHub Name": "federicobond",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Hugo Huang",
+    "Company": "Google LLC",
+    "GitHub Name": "tangenti",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Jamie Sinn",
+    "Company": "Individual",
+    "GitHub Name": "JamieSinn",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Janek Łukaszewicz",
+    "Company": "Google LLC",
+    "GitHub Name": "oxddr",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
     "Maintainer Name": "Jonathan Norris",
     "Company": "Dynatrace LLC",
     "GitHub Name": "jonathannorris",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Jose Miguel Colella",
+    "Company": "Individual",
+    "GitHub Name": "josecolella",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Justin Abrahms",
+    "Company": "eBay, Inc.",
+    "GitHub Name": "justinabrahms",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "kylejuliandev",
     "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
   },
@@ -10973,9 +11090,36 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
+    "Maintainer Name": "Marcin Olko",
+    "Company": "Individual",
+    "GitHub Name": "m-olko",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Matthew Elwell",
+    "Company": "Flagsmith",
+    "GitHub Name": "matthewelwell",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
     "Maintainer Name": "Michael Beemer",
     "Company": "Dynatrace LLC",
     "GitHub Name": "beeme1mr",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "Neagu Georgiana",
+    "Company": "Individual",
+    "GitHub Name": "NeaguGeorgiana23",
     "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
   },
@@ -11009,6 +11153,24 @@
   {
     "Lifecycle": "Incubating",
     "Project": "OpenFeature",
+    "Maintainer Name": "Sahid Velji",
+    "Company": "Individual",
+    "GitHub Name": "sahidvelji",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "sheepduke",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
     "Maintainer Name": "Simon Schrottner",
     "Company": "Individual",
     "GitHub Name": "aepfli",
@@ -11030,6 +11192,15 @@
     "Maintainer Name": "Todd Baert",
     "Company": "Dynatrace LLC",
     "GitHub Name": "toddbaert",
+    "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Incubating",
+    "Project": "OpenFeature",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "vahidlazio",
     "maintainers.yaml": "https://github.com/open-feature/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openfeature-maintainers@lists.cncf.io"
   },
@@ -12703,16 +12874,16 @@
     "Project": "Armada",
     "Maintainer Name": "",
     "Company": "",
-    "GitHub Name": "JamesMurkin",
+    "GitHub Name": "j-popps",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
   {
     "Lifecycle": "Sandbox",
     "Project": "Armada",
-    "Maintainer Name": "John Popplewell",
-    "Company": "Individual",
-    "GitHub Name": "j8169",
+    "Maintainer Name": "",
+    "Company": "",
+    "GitHub Name": "JamesMurkin",
     "maintainers.yaml": "https://github.com/armadaproject/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-armada-maintainers@lists.cncf.io"
   },
@@ -15149,8 +15320,8 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "gVisor",
-    "Maintainer Name": "",
-    "Company": "",
+    "Maintainer Name": "Shailend Chand",
+    "Company": "Individual",
     "GitHub Name": "shailend-g",
     "maintainers.yaml": "https://github.com/gvisor/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-gvisor-maintainers@lists.cncf.io"
@@ -20064,7 +20235,7 @@
     "Lifecycle": "Sandbox",
     "Project": "OpenEverest",
     "Maintainer Name": "Iaroslavna Soloveva",
-    "Company": "Individual",
+    "Company": "Solanica",
     "GitHub Name": "solovevayaroslavna",
     "maintainers.yaml": "https://github.com/openeverest/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-openeverest-maintainers@lists.cncf.io"
@@ -21737,15 +21908,6 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Praxis",
-    "Maintainer Name": "Alex Snaps",
-    "Company": "Individual",
-    "GitHub Name": "alexsnaps",
-    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
-    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
-  },
-  {
-    "Lifecycle": "Sandbox",
-    "Project": "Praxis",
     "Maintainer Name": "Aslak Knutsen",
     "Company": "Individual",
     "GitHub Name": "aslakknutsen",
@@ -21764,6 +21926,15 @@
   {
     "Lifecycle": "Sandbox",
     "Project": "Praxis",
+    "Maintainer Name": "Craig Brookes",
+    "Company": "Red Hat LLC",
+    "GitHub Name": "maleck13",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
     "Maintainer Name": "David Simmons",
     "Company": "Red Hat",
     "GitHub Name": "davidgs",
@@ -21776,6 +21947,24 @@
     "Maintainer Name": "Frederico Araujo",
     "Company": "IBM Research",
     "GitHub Name": "araujof",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
+    "Maintainer Name": "Guilherme Cassolato",
+    "Company": "Red Hat LLC",
+    "GitHub Name": "guicassolato",
+    "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
+    "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
+  },
+  {
+    "Lifecycle": "Sandbox",
+    "Project": "Praxis",
+    "Maintainer Name": "Ricardo Pchevuzinske Katz",
+    "Company": "Red Hat",
+    "GitHub Name": "rikatz",
     "maintainers.yaml": "https://github.com/praxis-proxy/.project/blob/main/maintainers.yaml",
     "Mailing List": "cncf-praxis-maintainers@lists.cncf.io"
   },
